@@ -1,7 +1,5 @@
 # Library Management System
 
-A small Java 21 console project for running a library: books, copies across branches, patrons, lending, reservations, transfers and recommendations. Everything is in memory, as the assignment asks.
-
 ## Features
 
 - **Books**: add, update, remove, and search by title, author or ISBN
@@ -21,11 +19,6 @@ A small Java 21 console project for running a library: books, copies across bran
 ## Run it
 
 Requires JDK 21 and Maven.
-
-```bash
-mvn package
-java -jar target/library-management-system-1.0.0.jar
-```
 
 Run the tests with `mvn test`.
 
@@ -87,9 +80,3 @@ classDiagram
     RecommendationStrategy <|.. HistoryBasedRecommendation
 ```
 
-## Project layout
-
-- `library/` : `Library` (entry point) and `LibraryApp` (demo)
-- `library/model/` : books, copies, patrons, loans, reservations, branches
-- `library/catalog/`, `search/`, `lending/`, `reservation/`, `transfer/`, `recommendation/` : one package per feature
-- `src/test/` : JUnit 5 tests
